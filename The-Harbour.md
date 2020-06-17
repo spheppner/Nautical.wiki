@@ -1,4 +1,4 @@
-# Home Harbour
+# Harbours
 
 The harbour is a player spawn, in which you can supply and repair your [[fleet]]. 
 
