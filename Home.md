@@ -1,5 +1,5 @@
 # Ahoy!
-This is Nautical. A game based on Battleships only better!
+This is Nautical. A game based on Battleships, only better!
 
 ## Idea
 We want to modernize the standard battleship game that you used to play on a piece of paper in school.
