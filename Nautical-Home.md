@@ -4,4 +4,4 @@ Ahoy!
 
 battleships (client/server) with terrain-map 
 
-each player has a [home harbour]
+each player has a [[home harbour]] for his [[fleet]] of [[ships]]
